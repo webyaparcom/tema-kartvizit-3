@@ -1,7 +1,7 @@
 {
   "name": "Leyla Çınar",
   "short_name": "Leyla Çınar",
-  "description": "Leyla Çınar’ın kişisel sitesi: haftalık köşe yazıları, deneme atölyeleri ve konuşmalar. Kurgusal demo; görseller temsilîdir.",
+  "description": "The personal site of Leyla Cinar: weekly columns, essay workshops and talks. Fictional demo; images are representative.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

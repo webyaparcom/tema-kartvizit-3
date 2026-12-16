@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -2225,7 +2225,7 @@
           "ru": "Leyla Çınar: тексты воскресного утра"
         },
         "metin": {
-          "tr": "On yıldır haftalık bir pazar ekinde şehir, kitap ve mutfak üzerine yazıyorum. Etikete dokunun, yazılar süzülsün. Yazar, yazılar ve yayın kurgusaldır; görseller temsilîdir.",
+          "tr": "On yıldır haftalık bir pazar ekinde şehir, kitap ve mutfak üzerine yazıyorum. Etikete dokunun, yazılar süzülsün.",
           "en": "For ten years I have written about the city, books and the kitchen in a weekly Sunday supplement. Tap a tag to filter the columns. The author, columns and outlet are fictional; images are representative.",
           "ar": "منذ عشر سنوات أكتب عن المدينة والكتب والمطبخ في ملحق أسبوعي يصدر يوم الأحد. المس وسمًا لتصفية المقالات. الكاتبة والمقالات والمنبر افتراضية والصور تمثيلية.",
           "de": "Seit zehn Jahren schreibe ich in einer wöchentlichen Sonntagsbeilage über Stadt, Bücher und Küche. Tippen Sie auf ein Stichwort, und die Texte werden gefiltert. Autor, Texte und Publikation sind fiktiv; die Bilder sind symbolisch.",
@@ -2520,7 +2520,7 @@
         "alt": "",
         "ikon": "edit",
         "not": {
-          "tr": "Yazar, yazılar ve yayın kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "The author, columns and outlet are fictional; images are representative.",
           "ar": "الكاتبة والمقالات والمنبر افتراضية والصور تمثيلية.",
           "de": "Autor, Artikel und Medium sind fiktiv; Bilder sind exemplarisch.",
@@ -2629,7 +2629,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Haftalık köşe yazıları, deneme atölyeleri ve konuşmalar. Yazar, yazılar ve yayın kurgusaldır; görseller temsilîdir.",
+          "tr": "Haftalık köşe yazıları, deneme atölyeleri ve konuşmalar.",
           "en": "Weekly columns, essay workshops and talks. The author, columns and outlet are fictional; images are representative.",
           "ar": "مقالات أسبوعية وورش كتابة ومحاضرات. الكاتبة والمقالات والمنبر افتراضية والصور تمثيلية.",
           "de": "Wöchentliche Kolumnen, Essay-Workshops und Vorträge. Autor, Kolumnen und Verlag sind fiktiv; Bilder sind repräsentativ.",
@@ -2722,7 +2722,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3058,7 +3058,7 @@
           "ru": "Где выходят тексты"
         },
         "metin": {
-          "tr": "Üstteki kartı kaydırıp atın ya da oklarla gezin; her kare bir yazının başladığı yer. Yazar, yazılar ve yayın kurgusaldır; görseller temsilîdir.",
+          "tr": "Üstteki kartı kaydırıp atın ya da oklarla gezin; her kare bir yazının başladığı yer.",
           "en": "Swipe the top card away or use the arrows; each frame is where a column began. The author, columns and outlet are fictional; images are representative.",
           "ar": "اسحب البطاقة العلوية جانبًا أو استخدم الأسهم؛ كل صورة مكان بدأت فيه مقالة. الكاتبة والمقالات والمنبر افتراضية والصور تمثيلية.",
           "de": "Wischen Sie die obere Karte weg oder blättern Sie mit den Pfeilen; jedes Bild ist der Anfang eines Beitrags. Autor, Beiträge und Veröffentlichung sind fiktiv; die Bilder sind symbolisch.",
